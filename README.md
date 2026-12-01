@@ -19,10 +19,11 @@ Procuro um **estágio como Analista SOC Nível 1 / Analista Júnior de Cibersegu
 
 ## 🛠️ Ferramentas e tecnologias
 
-**Segurança:** Kali Linux · Nmap · Metasploit · searchsploit · enum4linux · tcpdump · Sublist3r · Censys · Netcraft · Maltego
-**Sistemas e redes:** Windows · Linux (Ubuntu, Kali) · VirtualBox · TCP/IP · Firewall · SSH · Cisco Packet Tracer
-**Programação e dados:** Python · Jupyter · Java · C · Arduino · Git
+- **Segurança:** Kali Linux · Nmap · Metasploit · searchsploit · enum4linux · tcpdump · Sublist3r · Censys · Netcraft · Maltego
+- **Sistemas e redes:** Windows · Linux (Ubuntu, Kali) · VirtualBox · TCP/IP · Firewall · SSH · Cisco Packet Tracer
+- **Programação e dados:** Python · Jupyter · Java · C · Arduino · Git
 
 ## 📫 Contacto
 
 [LinkedIn](https://www.linkedin.com/in/kelson-sebastião-28006417b) · kelsondejesusdacosta@gmail.com
+
