@@ -25,5 +25,4 @@ Procuro um **estágio como Analista SOC Nível 1 / Analista Júnior de Cibersegu
 
 ## 📫 Contacto
 
-[LinkedIn](https://www.linkedin.com/in/kelson-sebastião-28006417b) · kelsondejesusdacosta@gmail.com
-
+[LinkedIn](https://www.linkedin.com/in/kelson-sebastião) · kelsondejesusdacosta@gmail.com
